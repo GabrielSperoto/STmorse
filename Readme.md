@@ -1,1 +1,1 @@
-<h1>a morse code system transceiver and receiver with stm32 micrcontroler</h1>
+<h1>a morse code system transceiver and receiver with stm32 microcontroler</h1>
